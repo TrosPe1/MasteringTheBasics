@@ -1,0 +1,26 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+10pytut/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Local data/output
+*.log
+*.tmp
+*.sqlite3
+web_scraper/books.txt
+inp_story_generator/stories.txt
+expense_tracker/expenses.json
